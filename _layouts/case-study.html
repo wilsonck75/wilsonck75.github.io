@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<main class="case-main">
+  <div class="wrap">
+    <p class="study-kicker"><a href="{{ "/work/" | relative_url }}">Work</a>{% if page.kicker %} · {{ page.kicker }}{% endif %}</p>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.summary %}
+    <p class="lede">{{ page.summary }}</p>
+    {% endif %}
+    {% if page.status %}
+    <p class="callout">{{ page.status }}</p>
+    {% endif %}
+    <div class="skeleton">
+      {{ content }}
+    </div>
+    <p class="muted"><a href="{{ "/work/" | relative_url }}">Back to work</a></p>
+  </div>
+</main>
