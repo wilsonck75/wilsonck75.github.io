@@ -1,50 +1,32 @@
 ---
 layout: case-study
-title: Independent technical and moat assessment
+title: Could a bank build this product itself?
 permalink: /work/technical-moat-assessment/
-kicker: Methods only
-summary: "Grade the claim, not the missing evidence. Read the code rather than the README. Name a replicator. Confirm the verdict before drafting."
-description: Diligence-method note with a synthetic target. Not an investment memo.
+kicker: Technical diligence
+summary: A founder says the company’s reconciliation engine is proprietary. I want to know what a bank’s own engineering team would have to recreate.
+description: A fictional reconciliation product illustrates how I test a technical claim and assess what a competitor could reproduce.
 ---
 
-<p class="synthetic">Synthetic target: “Harbor Ledger,” a fictional reconciliation tool. No real company, data room, deal, finished assessment, or finding is published.</p>
+I evaluate product architecture, engineering quality and competitive advantages for prospective and existing investments at Paladin. Harbor Ledger is a fictional example of how I approach that work.
 
-## 1. The user, and the decision
+## Start with the claim
 
-The requester needs an independent read on product architecture, engineering quality, and defensibility. The decision is a technical verdict, including “not assessable.” This is diligence method. It is not an investment memo, a valuation, or deal terms.
+Suppose Harbor Ledger reconciles payments across a bank’s internal systems. Its documentation describes a proprietary algorithm. A look at the public code shows a wrapper around an open-source matcher.
 
-## 2. Constraints
+That tells me what the public component does. The company could still have valuable private software, unusual data access or years of work embedded in the way people resolve exceptions. I’d separate those possibilities before drawing a conclusion.
 
-- Absence of evidence is not evidence of weakness.
-- Grade the claim rather than the gap.
-- Read sources rather than summaries.
-- Read code rather than the README.
-- Public copy uses a synthetic target only.
+## Put a specific competitor in the picture
 
-## 3. What I designed and built
+For a bank with an internal engineering team, I’d break the task into three parts.
 
-The method:
+| Part | What I’d investigate |
+| --- | --- |
+| Matching | Run the open-source component on the same difficult cases. Which errors does Harbor Ledger prevent? |
+| Integration | Identify what the bank already has and what it would need to build to connect its ledgers. |
+| Exceptions | Observe how staff resolve partial payments, reversals and duplicates. Could a competitor reproduce the rules and review history? |
 
-1. Read source, product documentation, and founder writing. If a deal is live, the data room is in scope privately; it is not described here.
-2. Classify what public code actually is.
-3. Check prior art and platform absorption.
-4. Put replication cost against a named replicator.
-5. Confirm which flywheel the deck actually draws.
-6. Confirm the verdict with the requester before drafting.
-7. Treat “not assessable” as a first-class verdict.
+## What would change my view?
 
-For Harbor Ledger, a README that claims “proprietary matching” is not evidence. The public repository, if it only wraps an open-source matcher, is evidence. A named replicator might be a bank’s internal tools team, not an abstract “competitor.”
+A repeatable improvement on difficult matches would support a claim about the algorithm. Fewer unresolved cases with the same matcher would point me toward the surrounding product. Those findings imply different development costs and different competitive risks.
 
-## 4. Failure points, and how success was evaluated
-
-Failures: treating a missing benchmark as proof of weakness, grading the pitch instead of the claim, stopping at the README, and drafting a verdict the requester has not confirmed.
-
-Success is a verdict tied to sources, a replication-cost table with a named replicator, and an explicit not-assessable path.
-
-## 5. What a human still had to approve
-
-The requester confirms the verdict before the note is drafted. A person still decides what the assessment is for. The model does not write an investment recommendation.
-
-## 6. What can be shown publicly
-
-The method and a synthetic target. Real companies, data rooms, deals, finished assessments, skill source, and findings stay private.
+Without comparable tests, I’d leave the algorithm claim open. My assessment distinguishes what I could verify, what I inferred and what evidence would change the conclusion. A reviewer can challenge my reasoning against those sources before the investment team acts.

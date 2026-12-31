@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<main class="page-main{% if page.wide %} wide{% endif %}">
+<main id="main" class="page-main{% if page.resume %} resume{% endif %}{% if page.wide %} wide{% endif %}">
   <div class="wrap">
     {% if page.title %}
     <p class="kicker">{{ page.kicker | default: site.title }}</p>

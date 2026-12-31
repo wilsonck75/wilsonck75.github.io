@@ -1,43 +1,24 @@
 ---
 layout: case-study
-title: A research process for portfolio managers
+title: Making valuations comparable across a team
 permalink: /work/thornburg-research-process/
-kicker: Thornburg
-summary: "Before the tools were models, the job was the same: learn what decision-makers needed, and how the work had to arrive if it was going to be used."
-description: Methods case study of the Thornburg research process. No holdings or internal research files.
+kicker: Thornburg Investment Management
+summary: I was managing portfolios when I became Thornburg’s first Director of Research. That gave me a seat on both sides of the research process.
+description: I led ten analysts and built a shared research platform and valuation methodology for portfolio managers.
 ---
 
-## 1. The user, and the decision
+## What would change the investment decision?
 
-The users were portfolio managers who had to make security-selection and portfolio decisions, and the sales team and clients who had to understand those decisions. As the firm’s first Director of Research, I had to learn both what information the managers needed and how it had to be delivered.
+Two analysts can reach the same price target for very different reasons. One may be counting on higher margins while the other expects stronger sales growth. A portfolio manager needs to see those assumptions to know what might change the investment case.
 
-Clients included pension funds, advisor platforms, wirehouses, and sovereign wealth funds. The audience types matter. The client names do not.
+When I set up Thornburg’s central research team, I asked portfolio managers what they needed to know, when they needed it and how they wanted to see it. Those answers shaped the work of the ten equity analysts I managed and mentored.
 
-## 2. Constraints
+## What we shared
 
-- Research had to be usable in a live portfolio process, not only complete.
-- Analysts needed a shared method for investigation, valuation, and communication.
-- Confidential holdings and internal research files stay private.
-- A process that analysts will not use is not a process.
+From September 2019 to January 2021, alongside my portfolio responsibilities, I designed and deployed a shared research platform and a common valuation methodology. The team had a consistent way to investigate a business, build a valuation and explain the investment case. That gave managers a way to compare assumptions across analysts while leaving room for different judgments about each business.
 
-## 3. What I designed and built
+I also taught the process to our sales team and presented investment strategies and portfolio decisions to pension funds, consultants, advisor platforms and sovereign wealth funds. Explaining a decision to a client is a good test of whether you understand the reasoning behind it.
 
-I created and led the central research team, managing and mentoring 10 equity research analysts. I designed and deployed a shared equity research platform and a standardized valuation methodology.
+## How it shapes my AI work
 
-The discovery work came first. I worked with portfolio managers to learn the content they needed and the form that would support a decision. I then standardized how the team investigated and valued opportunities, and how findings were communicated.
-
-I also taught the sales team the investment process and the centralized research process, and I presented strategies and positioning to institutional audiences.
-
-## 4. Failure points, and how success was evaluated
-
-The failure mode is familiar: research that is technically thorough and operationally late, or a valuation that cannot be compared across analysts. Success was a process managers would actually use, and a research product that could be explained to a client without a private briefing on how the sausage was made.
-
-## 5. What a human still had to approve
-
-Portfolio managers still owned the investment decision. Research informed that decision. It did not replace it.
-
-## 6. What can be shown publicly
-
-The discovery method, the audience types, and the fact that a shared process was built. Holdings, client names beyond those audience types, and internal research files are not published.
-
-This is the pre-AI version of the same skill the later workflow studies use: learn how the work is done, then make the steps, failure points, and success measure explicit.
+At Paladin, I still ask the person making the decision to walk me through the job. When someone asks for an automated summary, I want to see which figure they check first and which source they open when they doubt it. That is how I decide [what an investment brief should show]({{ '/work/investment-operations/' | relative_url }}).

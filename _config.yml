@@ -5,13 +5,13 @@ plugins:
 #-------------------------------
 # General Site Settings
 title: Charlie Wilson
-description: "I build and evaluate AI systems for real financial work. Former global portfolio manager. I can sit with the people who will use the system and still write the Python that makes it real."
+description: "I lead AI at Paladin Capital Group, build Python tools for investment research and portfolio monitoring, and assess the technology behind potential investments."
 baseurl: ""
 url: "https://wilsonck75.github.io"
 
 #-------------------------------
 # Identity
-subtitle: "Applied AI for financial work"
+subtitle: "AI for investment teams"
 location: "Washington, DC"
 email: "charliekwilson@gmail.com"
 resume_url: /docs/CharlieWilson_CV.pdf

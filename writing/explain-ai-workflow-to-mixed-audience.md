@@ -1,18 +1,20 @@
 ---
 layout: note
-title: How to explain an AI workflow to a mixed audience
+title: How I explain an AI workflow to a mixed audience
 permalink: /writing/explain-ai-workflow-to-mixed-audience/
-description: Steps, failure points, and how success will be measured. Depth can come after the room can retell the workflow.
+description: Start with a decision everyone can make, then change one detail and see what the audience notices.
 ---
 
-A mixed audience does not need a model lecture first. It needs a workflow it can retell.
+I’d start a demonstration with a page from a financial report and ask the room to find one number. Once people have seen the page, they can judge the model’s answer for themselves.
 
-Use three questions:
+Then I’d change one detail. Take the label off a chart. Give the model a second version of the document. Change the reporting period from a quarter to a year.
 
-1. What are the steps?
-2. Where can this fail?
-3. How will we know it worked?
+Now the group has a reason to ask how the system works. Someone new to AI can point to the missing label. An engineer can ask how we measure false extractions. A manager can decide which errors should stop a report from going out.
 
-Someone asking what a model is can follow that. Someone who wants to discuss post-training can still go deeper after the workflow is on the table.
+I use three questions to keep everyone in the same conversation.
 
-I have used the same structure with investment audiences: show the process, name the judgment calls, and say what would change the decision. The tools changed. The explanation did not.
+- What steps did the system take?
+- Where could it make a mistake?
+- What evidence would tell us it worked?
+
+[Teaching beginners and scientists in the same room]({{ '/work/teaching-mixed-audiences/' | relative_url }})

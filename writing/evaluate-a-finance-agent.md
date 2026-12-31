@@ -1,19 +1,34 @@
 ---
 layout: note
-title: How to evaluate a finance agent
+title: Right math, wrong quarter
 permalink: /writing/evaluate-a-finance-agent/
-description: A finance agent is fit for use only if a second reviewer can recompute the reference and score the same failure the same way.
+description: Test a finance agent on gross margin. A single choice of comparison period reverses the conclusion.
 ---
 
-A finance agent is easy to over-trust because the deliverable looks like work product. A memo, a dashboard, or a completed checklist can hide a wrong period, a wrong unit, or a calculation nobody recomputed.
+A finance agent can calculate every percentage correctly and still reverse the conclusion. Here’s a simple test I’d give it. The figures and sample answer are fictional.
 
-A useful evaluation has four parts.
+> Did gross margin improve year over year in Q3 2026? Show your calculation and give the change in basis points.
 
-1. A task with a decision, not only a prompt.
-2. A reference a person can check independently.
-3. A rubric that names accuracy, reasoning, task completion, and deliverable quality.
-4. A failure log specific enough to change a go or no-go.
+All dollar amounts are in millions.
 
-If two reviewers cannot apply the rubric the same way, the evaluation is not ready. If the reference is the model’s own arithmetic, there is no evaluation.
+| Period | Revenue | Gross profit | Gross margin |
+| --- | ---: | ---: | ---: |
+| Q3 2025 | $50.0 | $16.0 | 32.0% |
+| Q2 2026 | $60.0 | $18.0 | 30.0% |
+| Q3 2026 | $60.0 | $18.6 | 31.0% |
 
-This note is a method. It does not publish real eval items.
+## A plausible answer
+
+“Yes. Gross margin rose from 30% to 31%, an improvement of 100 basis points.”
+
+The arithmetic checks out. The agent compared Q3 with Q2 of the same year.
+
+## What I’d want the reviewer to see
+
+Q3 2026 gross margin was 31% ($18.6M ÷ $60M), down from 32% ($16M ÷ $50M) in Q3 2025. Gross margin **fell 100 basis points year over year**, even as it rose 100 basis points from the previous quarter.
+
+## How I’d score it
+
+I’d score period selection, arithmetic and direction separately. The first answer earns credit for arithmetic and fails the task. In a brief, I’d put both period labels beside the conclusion so a reviewer could spot the mistake.
+
+For a longer assignment I also check whether the agent finished every step and delivered what was requested. The [finance evaluation case study]({{ '/work/finance-evaluation/' | relative_url }}) explains how I approach those judgments across reviewers.

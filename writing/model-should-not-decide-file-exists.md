@@ -1,14 +1,20 @@
 ---
 layout: note
-title: A model should not decide whether the file exists
+title: The missing board pack
 permalink: /writing/model-should-not-decide-file-exists/
-description: Completeness is a deterministic check. Generation comes after the file set is known.
+description: An image-only PDF can disappear from a summary even when it is sitting in the right folder.
 ---
 
-A probabilistic model is the wrong system to answer a yes-or-no inventory question.
+Imagine the agenda lists five companies. The folder contains five board packs. The brief covers four. Where did the fifth company go?
 
-Did the board pack arrive? Was the image-only PDF included? Does the agenda match the file set? Those questions have a source of record: the folder, the mailbox, the document store. Retrieval and classification can be deterministic. The model can summarize after the set is known.
+One possibility is a scanned PDF. A text extractor sees an empty document and the model writes a coherent summary of everything else. If the reviewer only reads the summary, the missing company is easy to overlook.
 
-The failure mode is familiar. Text extraction returns nothing, the model writes around the gap, and the brief looks complete. The missing file was never flagged.
+I separate three questions before asking a model to draft.
 
-The rule is simple. Decide which system is allowed to assert that a file exists. Keep that check deterministic. Let the model extract or summarize only after the inventory is closed. Keep a person on release.
+1. **Did the file arrive?** Compare the agenda with the inventory in the document store.
+2. **Could we read it?** Record the page count and extraction result for each file. A scan might need optical character recognition.
+3. **Did the brief cover it?** Reconcile the draft against the inventory and show any unresolved gaps to a reviewer.
+
+I want the reviewer to see that fifth file even when the system can’t read a word of it.
+
+[How I prepare an investment brief]({{ '/work/investment-operations/' | relative_url }})

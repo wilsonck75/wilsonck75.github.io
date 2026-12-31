@@ -1,0 +1,11 @@
+{% assign slugs = include.slugs | split: ',' %}
+<ul class="list-plain">
+  {% for slug in slugs %}
+    {% assign address = include.section | append: slug | append: '/' %}
+    {% assign entry = site.pages | where: 'url', address | first %}
+    <li>
+      <a class="title" href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a>
+      <div class="muted">{{ entry.description | escape }}</div>
+    </li>
+  {% endfor %}
+</ul>

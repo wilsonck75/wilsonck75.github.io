@@ -1,20 +1,32 @@
 ---
 layout: page
-title: About
+title: About me
 permalink: /about/
-description: Investor, then AI builder. Client-facing research work, Paladin workflow design, and teaching mixed audiences.
+description: Charlie Wilson, Ph.D. From seismic imaging and global equity portfolios to building and evaluating AI at Paladin Capital Group.
 ---
 
-I spent nearly twenty years in global equity research and portfolio management. The work that still matters from that period is not a ticker list. It is the habit of sitting with the person who has to make a decision, learning what they actually need, and delivering it in a form they can use.
+I started my career using earthquake waves to study the structure of the Earth’s crust. In geophysics, you work backward from measurements at the surface to understand something you can’t observe directly. I found that habit useful when I started studying companies.
 
-At Thornburg I presented investment process and portfolio decisions to pension funds, advisor platforms, wirehouses, and sovereign wealth funds. I also taught the sales team the research process I built as the firm’s first Director of Research. That job started with portfolio managers: what information they needed, and how it had to arrive if it was going to change a decision. I turned that into a shared process for investigation, valuation, and communication.
+## From field data to company research
 
-The same discovery skill now sits in front of AI work. At Paladin I am Director of AI and Data Analytics. I work with investment and operations teams to see how the job is done, then turn that into a prototype with clear steps, failure points, and a way to measure success. Public descriptions of that work use synthetic examples. They do not include firm data.
+After a Ph.D. in geophysics at the University of Colorado Boulder and research at Stanford and Columbia, I joined Marsico Capital Management. I became a partner and senior equity analyst, covering businesses across energy, materials, payments, technology and health care.
 
-Real financial work fails in ordinary ways. Documents are messy. Different systems own different facts. A fluent summary can still cite the wrong page, the wrong period, or a number that nobody checked. A useful system decides which source is allowed to assert a fact, keeps retrieval deterministic, lets the model extract or summarize, measures the result against a gold set or a source re-read, and keeps a person on release.
+Over thirteen years at Thornburg Investment Management, I co-managed international equities and a roughly $1 billion emerging markets strategy. I talked to executives, suppliers, customers and regulators to test the assumptions in my models. I also presented our decisions to clients, including pension funds and sovereign wealth funds.
 
-I also teach. Sessions have included Paladin, George Mason University’s National Security Institute, Loyola Marymount University, and the National Democratic Institute. One of the harder rooms was a senior-living community whose audience included former intelligence professionals and NASA scientists. Some people asked what a model is. Others wanted to discuss post-training. The job was to keep the same workflow intelligible at both ends: steps, failure points, and how success would be measured.
+As Thornburg’s first Director of Research, I built and led a team of ten analysts while continuing to manage portfolios. We needed a way for a portfolio manager to compare two valuations and quickly see what each analyst believed. That led me to build a [shared research platform and valuation process]({{ '/work/thornburg-research-process/' | relative_url }}).
 
-I hold a Ph.D. in geophysics and am pursuing an M.S. in Analytics at Georgia Tech. I serve on the Powering Potential board and the New Mexico Climate Investment Center finance committee. Earlier I served on the CU Boulder Geological Sciences advisory board.
+## Building AI at Paladin
 
-[LinkedIn](https://www.linkedin.com/in/charlie-wilson-dc/) · [Resume]({{ "/resume/" | relative_url }}) · [Work]({{ "/work/" | relative_url }})
+In 2026, I joined [Paladin Capital Group](https://www.paladincapgroup.com/team-member/charlie-wilson-phd/) as its first Director of AI and Data Analytics. I lead AI strategy and implementation and write Python tools for investment research, deal sourcing and portfolio monitoring.
+
+Some days I’m working with an investment team to trace a number back to a board deck. Other days I’m comparing technology vendors or investigating [how hard it would be to replicate a company’s product]({{ '/work/technical-moat-assessment/' | relative_url }}). I also advise executives and portfolio company leaders on adoption, security and governance.
+
+Through a separate part-time contract with Uber AI Solutions, I evaluate AI agents on financial tasks. In an earlier engagement, I became a lead reviewer and helped about ten contributors [apply consistent scoring standards]({{ '/work/finance-evaluation/' | relative_url }}).
+
+## Teaching and service
+
+One of the most interesting rooms I’ve taught in was a senior living community. Some people asked what a model was. Others, including people with deep technical backgrounds, wanted to discuss post-training. The group included former intelligence professionals and NASA scientists. [Here’s how I approach a room like that]({{ '/work/teaching-mixed-audiences/' | relative_url }}).
+
+I’m based in Washington, DC, and am pursuing an M.S. in Analytics at Georgia Tech. I serve on the [Powering Potential board](https://poweringpotential.org/our-team-2/) and the New Mexico Climate Investment Center finance committee. I previously served on CU Boulder’s Geological Sciences advisory board.
+
+[Email me](mailto:{{ site.email }}) · [LinkedIn]({{ site.linkedin }}) · [Résumé]({{ '/resume/' | relative_url }})

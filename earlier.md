@@ -1,17 +1,15 @@
 ---
 layout: page
-title: Earlier work
+title: Earlier research and code
 permalink: /earlier/
-kicker: Demoted projects
-description: Older technical projects kept for completeness. They are not the current portfolio.
+kicker: Archive
+description: Selected work in seismic imaging, climate visualization and Python algorithms.
 ---
-
-These projects are earlier technical work. They are listed here so old links still have a home. They are not the current public story.
 
 <ul class="list-plain">
   <li>
     <a class="title" href="{{ "/projects/global-crustal-thickness-receiver-functions/" | relative_url }}">Global crustal thickness via teleseismic receiver functions</a>
-    <div class="muted">Geophysics coursework and open seismic data.</div>
+    <div class="muted">Estimating crustal thickness from open seismic data.</div>
   </li>
   <li>
     <a class="title" href="{{ "/projects/nz-p-wave-moveout/" | relative_url }}">P-wave moveout across New Zealand</a>
@@ -19,10 +17,10 @@ These projects are earlier technical work. They are listed here so old links sti
   </li>
   <li>
     <a class="title" href="{{ "/projects/prime-numbers-python/" | relative_url }}">Finding prime numbers with Python</a>
-    <div class="muted">An older algorithms note.</div>
+    <div class="muted">Comparing ways to find prime numbers and measuring how they scale.</div>
   </li>
   <li>
     <a class="title" href="https://wilsonck75.github.io/global-warming-dashboard/">Global warming inequality dashboard</a>
-    <div class="muted">CSE 6242 team dashboard. Linked here only as earlier work.</div>
+    <div class="muted">A Georgia Tech team project on regional differences in warming rates.</div>
   </li>
 </ul>

@@ -1,17 +1,12 @@
-<footer class="site-footer">
-  <div class="wrap footer-row">
-    <div>
-      <div>{{ site.title }} · {{ site.location }}</div>
-      <div><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
-    </div>
-    <div>
+<footer>
+  <div class="frame">
+    <span>{{ site.title }} &nbsp;·&nbsp; {{ site.location }}</span>
+    <div class="social">
+      <a href="mailto:{{ site.email }}">Email</a>
       <a href="{{ site.linkedin }}">LinkedIn</a>
-      ·
       <a href="{{ site.github }}">GitHub</a>
-      ·
-      <a href="{{ "/resume/" | relative_url }}">Resume</a>
-      ·
-      <a href="{{ "/earlier/" | relative_url }}">Earlier work</a>
+      <a href="{{ '/writing/' | relative_url }}">Writing</a>
+      <a href="{{ '/earlier/' | relative_url }}">Earlier work</a>
     </div>
   </div>
 </footer>

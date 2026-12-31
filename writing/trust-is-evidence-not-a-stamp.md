@@ -1,19 +1,16 @@
 ---
 layout: note
-title: Trust is a view over evidence, not a release stamp
+title: When two checks agree on the wrong answer
 permalink: /writing/trust-is-evidence-not-a-stamp/
-description: A quality grade should be computed from checks and source re-reads. It should not be a badge the model awards itself.
+description: A second calculation can repeat the first mistake. Going back to the source tests a different assumption.
 ---
 
-A stored number can look official because it sits in a table. That is not evidence.
+Imagine an extractor reads a year-to-date revenue figure as quarterly revenue. A second system recalculates the margin using the extracted table. Everything ties.
 
-A more honest quality view is built from checks:
+Both checks relied on the same period label. Nobody looked at the heading on the original page.
 
-- identities and units
-- quarter-over-quarter jumps
-- disagreement across sources
-- a sample re-read against the source document
+For financial records, I want arithmetic checks, changes from prior periods and comparisons across documents. I also want someone or something to go back to a sample of the original pages and verify what the figures mean. That last step can catch a mistake the other checks share.
 
-A grade computed from that evidence is a view. It is not permission to release. A machine may clear a unanimous false positive. It should not silently release a disputed number.
+A quality score can help me decide where to look first. The reviewer still needs to see which checks passed, which failed and which were never run.
 
-Synthetic example: revenue on a slide is $42.6 million. The statement says $41.9 million. The grade should fall because the sources disagree. A person still decides which figure, if any, can leave the building.
+[How I score a document extraction]({{ '/work/document-extraction/' | relative_url }})

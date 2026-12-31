@@ -2,77 +2,92 @@
 layout: default
 title: Home
 ---
-<main class="home-main">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <img class="portrait" src="{{ site.avatar_image | relative_url }}" alt="Charlie Wilson">
+<main id="main" class="frame">
+  <section class="intro" aria-labelledby="intro-title">
+    <div class="headline">
+      <p class="overline">Director of AI and Data Analytics <i>·</i> <span>Paladin Capital Group</span></p>
+      <h1 id="intro-title">I build and test AI for investment teams.</h1>
+    </div>
+    <figure class="photo">
+      <img src="{{ site.avatar_image | relative_url }}" width="886" height="886" alt="Charlie Wilson">
+    </figure>
+    <div class="bio">
+      <p class="text">I spent nearly 20 years in equity research and portfolio management. As Paladin’s first AI director, I lead our AI strategy and build research tools in Python. I also help investors test the technical claims behind a pitch.</p>
+      <div class="contact">
+        <a class="primary" href="#case">See how it works <span aria-hidden="true">↓</span></a>
+        <a href="mailto:{{ site.email }}">Email me <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature" id="case" aria-labelledby="case-title">
+    <article>
+      <p class="micro">Portfolio monitoring &nbsp; / &nbsp; Synthetic example</p>
+      <h2 id="case-title">Which revenue figure goes in the brief?</h2>
+      <p>The board deck reports $700,000 more revenue than the financial statement. I built a workflow that flags discrepancies, shows both sources and holds the brief for review.</p>
+      <a class="link" href="{{ '/work/investment-operations/' | relative_url }}">Read the case study <span aria-hidden="true">→</span></a>
+    </article>
+    <div class="sample" role="group" aria-label="Synthetic quarterly review">
+      <div class="fig"><b>Northline Components</b><span class="micro">Q3 · USD</span></div>
+      <div class="switch" role="group" aria-label="Choose a metric" hidden>
+        <button type="button" aria-controls="revenue" aria-pressed="true">Revenue</button>
+        <button type="button" aria-controls="cash" aria-pressed="false">Operating cash flow</button>
+      </div>
+      <div aria-live="polite" aria-atomic="true">
+        <div class="panel" id="revenue">
+          <h3>Revenue</h3>
+          <div class="row">Board deck, page 4 <strong>$42.6M</strong></div>
+          <div class="row">Financial statement <strong>$41.9M</strong></div>
+          <p class="verdict"><b>Hold the brief.</b> Keep the statement as the official record. Ask the deal team whether the slide used a preliminary figure.</p>
+        </div>
+        <div class="panel" id="cash">
+          <h3>Operating cash flow</h3>
+          <div class="row">Board deck, page 4 <strong>Unlabeled chart</strong></div>
+          <div class="row">Extracted amount <strong>None</strong></div>
+          <p class="verdict"><b>Leave the field blank.</b> A bar without a value label is too imprecise to cite. Ask for the underlying figure before using it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="more" id="work" aria-labelledby="selected">
+    <div class="sectionhead">
+      <h2 id="selected">Selected work</h2>
+      <a class="link" href="{{ '/work/' | relative_url }}">All work <span aria-hidden="true">→</span></a>
+    </div>
+    <a class="item" href="{{ '/work/technical-moat-assessment/' | relative_url }}">
+      <span class="type">Technical diligence</span>
       <div>
-        <p class="kicker">{{ site.location }}</p>
-        <h1>Charlie Wilson</h1>
-        <p class="lede">I build and evaluate AI systems for real financial work. Former global portfolio manager. I can sit with the people who will use the system and still write the Python that makes it real.</p>
-        <p class="sublede">I start by learning how the work is actually done, then turn that into a workflow with clear steps, failure points, and a way to measure success.</p>
-        <div class="meta-row">
-          <a href="mailto:{{ site.email }}">{{ site.email }}</a>
-          <a href="{{ site.linkedin }}">LinkedIn</a>
-          <a href="{{ site.github }}">GitHub</a>
-          <a href="{{ "/resume/" | relative_url }}">Resume</a>
-        </div>
+        <h3>Could a bank build this product itself?</h3>
+        <p>For a fictional reconciliation tool, I show how I’d test a founder’s claim about proprietary software and identify what a bank would have to recreate.</p>
       </div>
-    </div>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="item" href="{{ '/work/finance-evaluation/' | relative_url }}">
+      <span class="type">AI evaluation</span>
+      <div>
+        <h3>What makes a financial analysis pass review?</h3>
+        <p>As a lead reviewer through Uber AI Solutions, I helped about ten contributors score financial analysis consistently. I now test AI agents on multistep finance tasks in a separate part-time contract.</p>
+      </div>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="item" href="{{ '/work/thornburg-research-process/' | relative_url }}">
+      <span class="type">Research leadership</span>
+      <div>
+        <h3>Making valuations comparable across a team</h3>
+        <p>As Thornburg’s first Director of Research, I led ten equity analysts and built a shared research platform so portfolio managers could compare the assumptions behind their valuations.</p>
+      </div>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <h2 class="section-title">Featured work</h2>
-      <div class="card-grid">
-        <a class="card" href="{{ "/work/investment-operations/" | relative_url }}">
-          <span class="badge">Paladin · sanitized</span>
-          <h3>Building a reviewable AI workflow for investment operations</h3>
-          <p>Source-of-record rules, cited extraction, validation, and a human gate before anything is treated as distributable.</p>
-        </a>
-        <a class="card" href="{{ "/work/harness/" | relative_url }}">
-          <span class="badge">Work in progress</span>
-          <h3>harness: a Claude agent loop with permissions, budgets, and tests</h3>
-          <p>A small Messages API loop. The public repository is being prepared for release.</p>
-        </a>
-        <a class="card" href="{{ "/work/finance-evaluation/" | relative_url }}">
-          <span class="badge">Evaluation</span>
-          <h3>Finance workflows and model review</h3>
-          <p>How finance-specific tasks, rubrics, and reference checks change a go or no-go decision.</p>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2 class="section-title">How I work</h2>
-      <ol class="how-list">
-        <li>Decide which system is allowed to assert a fact.</li>
-        <li>Keep retrieval deterministic.</li>
-        <li>Let the model extract or summarize.</li>
-        <li>Measure against a gold set or a source re-read.</li>
-        <li>Keep a human on release.</li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2 class="section-title">Current work</h2>
-      <div class="current-work">
-        <div class="card">
-          <span class="badge">Paladin Capital Group</span>
-          <h3>Director of AI and Data Analytics</h3>
-          <p>Designing, building, and evaluating enterprise AI workflows with investment and operations teams. Public write-ups use synthetic examples only.</p>
-        </div>
-        <div class="card">
-          <span class="badge">Uber AI Solutions</span>
-          <h3>AI evaluation for financial services</h3>
-          <p>Applied evaluation of multistep finance workflows, and earlier lead review of finance-specific model evaluations. Client identity is omitted.</p>
-        </div>
-      </div>
-      <p style="margin-top:1.2rem"><a href="{{ "/work/" | relative_url }}">See all case studies</a></p>
+  <section class="background" id="about" aria-labelledby="about-title">
+    <h2 id="about-title">Before AI</h2>
+    <div>
+      <p>I started in geophysics, using earthquake waves to study the Earth’s crust. I went on to research companies at Marsico and co-manage a roughly $1 billion emerging markets strategy at Thornburg.</p>
+      <p>What would make me change my mind about an investment? For a valuation, I’d want to see which assumption drives the result. For an AI-generated brief, I’d start by opening the source document.</p>
+      <a class="link" href="{{ '/about/' | relative_url }}">More about me <span aria-hidden="true">→</span></a>
     </div>
   </section>
 </main>
+<script src="{{ '/assets/js/quarterly-review.js' | relative_url }}" defer></script>

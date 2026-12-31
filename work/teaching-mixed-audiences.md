@@ -1,38 +1,24 @@
 ---
 layout: case-study
-title: Teaching mixed audiences
+title: Teaching AI to beginners and scientists in the same room
 permalink: /work/teaching-mixed-audiences/
-kicker: Short note
-summary: "The same session can include someone asking what a model is and someone asking about post-training. The explanation has to survive both."
-description: Short note on teaching AI to mixed technical audiences.
+kicker: Teaching and adoption
+summary: At a senior living community, some people wanted to know what a model was. Others wanted to talk about post-training. The audience included former intelligence professionals and NASA scientists.
+description: How I use one familiar decision to teach a group with a wide range of technical experience.
 ---
 
-## 1. The user, and the decision
+The hard part was deciding where to start. Opening with the mechanics of model training would have lost some people immediately. Staying at the level of a product demo would have left others with their most interesting questions unanswered.
 
-Workshop audiences have included Paladin, George Mason University’s National Security Institute, Loyola Marymount University, and the National Democratic Institute. One session was at a senior-living community whose audience included former intelligence professionals and NASA scientists.
+## One problem, two levels of detail
 
-The decision for the teacher is what to leave in. The decision for the audience is whether they can see the workflow clearly enough to judge it.
+I like to begin with a task people can judge for themselves. Here’s an example I’d use today. Put two quarterly revenue figures on screen and ask which one belongs in a report.
 
-## 2. Constraints
+First, give everyone the source documents. Ask where the figures came from and what they’d do if the numbers differed. Then show how software finds the files, how a model reads the chart and how a reviewer resolves the conflict. The technical discussion can go deeper into extraction accuracy without leaving the original question behind.
 
-- Technical range in one room can be extreme.
-- Slides and attendee names stay unpublished.
-- A demo that only impresses the most technical person has failed the room.
+I’d end by changing the example. If the chart has no number printed over the bar, should the model estimate the value? The answer tells me more about what the audience understood than a show of hands at the end of a demo.
 
-## 3. What I designed and built
+## Where I teach
 
-I start from the work, not from the model card. Show the steps. Name the failure points. Say how success will be measured. Then add depth for the people who want it.
+I’ve led hands-on AI workshops for Paladin and George Mason University’s National Security Institute. I’ve also worked with Loyola Marymount University and the National Democratic Institute on enterprise AI adoption. Earlier, I taught investment research methods to the sales team at Thornburg.
 
-That is the same structure as a case study. It is also how I explained investment process to sales teams and clients at Thornburg.
-
-## 4. Failure points, and how success was evaluated
-
-The session fails if beginners leave with a slogan and specialists leave with no mechanism. Success is a room that can retell the workflow: what the system is allowed to assert, where a person still reviews, and what would count as a miss.
-
-## 5. What a human still had to approve
-
-The audience still decides whether the explanation was usable. I do not treat a completed slide deck as evidence that the teaching worked.
-
-## 6. What can be shown publicly
-
-The audience types and the teaching method. No slides, no attendee names, no internal workshop materials.
+[How I structure a mixed-audience demonstration]({{ '/writing/explain-ai-workflow-to-mixed-audience/' | relative_url }})

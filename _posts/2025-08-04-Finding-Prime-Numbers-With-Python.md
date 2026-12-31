@@ -8,8 +8,6 @@ categories: [python, data-science, mathematics, algorithms]
 tags: [Python, Primes, Data Analysis, Visualization, Jupyter, Optimization]
 ---
 
-# Finding Prime Numbers with Python: An Optimized Data Science Approach
-
 In this post, I'm going to walk you through a comprehensive and **optimized** data science approach to finding and analyzing prime numbers using Python. This implementation features an enhanced algorithm that's **~2x faster** than basic approaches, along with statistical analysis, advanced visualizations, and professional data export capabilities - making it a complete toolkit for prime number research and education.
 
 If you're not sure what a prime number is, it's a natural number greater than 1 that has exactly two positive divisors: 1 and itself. For example, 7 is prime because only 7 and 1 divide evenly into it, while 8 is not prime because 2 and 4 also divide into it.

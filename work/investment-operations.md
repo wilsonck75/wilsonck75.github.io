@@ -1,85 +1,38 @@
 ---
 layout: case-study
-title: Building a reviewable AI workflow for investment operations
+title: Which revenue figure goes in the brief?
 permalink: /work/investment-operations/
-kicker: Paladin · sanitized
-summary: "A financial institution needs numbers it can defend. The useful system is the one that knows which source owns a fact, cites the page, and stops for a person before anything is treated as distributable."
-description: Sanitized architecture case study for a reviewable investment-operations workflow. Synthetic examples only.
+kicker: Portfolio monitoring
+summary: Northline’s board deck shows $42.6 million in Q3 revenue. The financial statement shows $41.9 million. The difference is $700,000. Should the brief go out?
+description: A fictional company’s board deck and financial statement disagree. See what a reviewer needs before releasing a quarterly brief.
 ---
 
-<p class="synthetic">This page uses a synthetic company, a synthetic board excerpt, and a synthetic exception. It does not publish firm data, deals, holdings, internal metrics, schemas, internal URLs, or code.</p>
+> **Hold the brief.** Keep the statement as the official record and ask the deal team whether the slide used a preliminary figure. Both numbers stay visible until the reviewer resolves the difference.
 
-## 1. The user, and the decision
+Northline Components and its financials are fictional. This example illustrates how I designed a portfolio monitoring workflow at Paladin Capital Group.
 
-The users are investment and operations staff who have to answer a recurring question: what do we actually know about this company this quarter, and is that knowledge solid enough to brief a reviewer?
+## What the reviewer sees
 
-At the start, the request often sounds like “can the model just read the board pack?” The real objective is narrower and harder. Someone needs a cited figure, a definition, a period, and a record of what was checked. They also need to know what is missing.
+| Source | Q3 revenue | Review note |
+| --- | ---: | --- |
+| Board deck, page 4 | $42.6M | Check whether the figure is preliminary. |
+| Financial statement | $41.9M | Keep as the official figure. |
 
-The customer-facing analogue is discovery. Sit with the people who already do the work. Watch which file they open first, which number they refuse to take from a slide, and which exception they escalate. Then turn that into a workflow.
+Page 4 also shows a gross margin of 31% and a chart of operating cash flow. The chart has no value label. I’d keep the margin with its citation and leave cash flow blank. An empty field tells the next reader what they still need to find.
 
-## 2. Constraints
+## What I built
 
-- Different systems own different facts. Membership, valuations, official financials, and board materials are not interchangeable.
-- External market data may suggest. It does not overwrite internal truth.
-- Board decks mix prose, charts, and image tables. Official statements remain the authority for full statements.
-- A disputed number cannot be released because a model sounded confident.
-- Cost, filing, and distribution all have operational limits. A brief is not distributable until a person signs off.
+I started with the people who already prepared these reviews. Which document did they open first? Which number would they refuse to take from a slide? What would make them call the deal team?
 
-## 3. What I designed and built
+Those answers determined where I used code, where I used a model and where a person still makes the decision.
 
-The operating pattern has five steps.
+1. **Inventory the documents.** Code checks the files, identifies duplicates and sets ambiguous files aside. A scanned PDF with no text still belongs in the inventory.
+2. **Read each source on its own terms.** Parse spreadsheet cells directly. Use a vision model for slide images, charts and tables. Keep the printed label, period, currency and page with the value.
+3. **Check the figures.** Test accounting relationships, unit changes, large quarter-to-quarter moves and conflicts between sources. A board slide can flag an issue with the statement. It cannot overwrite it.
+4. **Go back to the page.** A separate pass checks a sample of extracted claims against the originals. Reviewers can inspect the evidence and decide whether to release the brief.
 
-1. **Ingest.** Spreadsheet financials can be parsed deterministically. PDF and slide decks go through a model path. New files are fingerprinted. A different file is never overwritten. Ambiguous files are parked for review.
-2. **Extract with citations.** A vision extractor reads charts and image tables, cites pages, keeps the printed label, and records currency and period. It refuses to invent unlabeled chart points.
-3. **Validate.** Stored values are checked for identities, units, quarter-over-quarter jumps, and cross-source disagreement.
-4. **Verify a sample against source.** A separate pass re-reads the source document for sampled claims. Trust is computed from that evidence.
-5. **Hold a human gate.** Exception lists, weekly briefs, and anything treated as distributable wait for a person.
+## How I test it
 
-A weekly deal-review brief follows the same order. First resolve the materials, reconcile them against the agenda, classify files, extract text, and OCR image-only PDFs. Only then does a model write the brief. Image-only files are flagged, never dropped.
+An extractor can copy every digit correctly and still attach a year-to-date figure to a single quarter. I score the number, period and page separately. The [document extraction example]({{ '/work/document-extraction/' | relative_url }}) shows how an invented value can slip past a check that only counts the figures a model found.
 
-### Synthetic walkthrough
-
-<p class="synthetic">Synthetic company: Northline Components. Synthetic period: Q3. These figures are invented for illustration.</p>
-
-**Board excerpt, page 4.** A slide titled “Q3 operating snapshot” shows revenue of $42.6 million and a gross margin of 31%. The chart has no labeled point for operating cash flow.
-
-**Extracted table**
-
-| Metric | Value | Period | Page | Status |
-| --- | ---: | --- | ---: | --- |
-| Revenue | $42.6 million | Q3 | 4 | Cited |
-| Gross margin | 31% | Q3 | 4 | Cited |
-| Operating cash flow | — | Q3 | 4 | Not extracted; unlabeled chart |
-
-**Validation flag.** The official statement extract, treated here as the authority for full statements, shows Q3 revenue of $41.9 million. The board slide and the statement disagree.
-
-**Human review note.** “Hold revenue. Statement remains the source of record. Ask the deal team whether the slide is a preliminary figure. Do not distribute the brief.”
-
-## 4. Failure points, and how success was evaluated
-
-Typical failures:
-
-- The model fills an unlabeled chart point.
-- A board figure overwrites an official statement.
-- An image-only PDF is dropped because text extraction returned nothing.
-- A brief is written before the file set is complete.
-- A filing step overwrites a different document with the same name.
-
-Success is not a fluent paragraph. Success is a cited value, a recorded definition and period, a validation result, and a sample that still matches the source on re-read. Extraction quality can be scored against a gold set: recall, precision, value accuracy, page attribution, and period match. The companion extraction study shows that method with synthetic labels.
-
-## 5. What a human still had to approve
-
-The model is not allowed to decide:
-
-- whether a required file exists
-- whether an empty extraction is acceptable
-- whether a disputed number is released
-- whether a brief is distributed
-
-A person owns the exception list and the release.
-
-## 6. What can be shown publicly
-
-The operating pattern, the control points, and a synthetic walkthrough. The private platform, its repositories, schemas, screenshots, and firm documents stay private. A read-only research interface can be described as an internal prototype: cited answers, source-of-record versus external suggestion. Some of that interface is unfinished, including per-caller access control. It is not a finished firm-wide assistant.
-
-This is investment-operations architecture for a regulated workflow. It is not a claim that any particular model vendor is a customer of the firm.
+I use the same sequence for weekly deal reviews. Reconcile the agenda with the files, check for image-only PDFs and identify gaps before drafting. A read-only question-answering interface for this work remains a prototype.

@@ -1,16 +1,12 @@
-<header class="site-header">
-  <div class="wrap site-header-inner">
-    <a class="brand" href="{{ "/" | relative_url }}">
-      {% if site.avatar_image %}
-      <img src="{{ site.avatar_image | relative_url }}" alt="">
-      {% endif %}
-      <span>{{ site.title }}</span>
-    </a>
-    <nav class="nav" aria-label="Primary">
-      <a href="{{ "/work/" | relative_url }}" {% if page.url contains "/work" %}aria-current="page"{% endif %}>Work</a>
-      <a href="{{ "/about/" | relative_url }}" {% if page.url contains "/about" %}aria-current="page"{% endif %}>About</a>
-      <a href="{{ "/resume/" | relative_url }}" {% if page.url contains "/resume" %}aria-current="page"{% endif %}>Resume</a>
-      <a href="{{ "/writing/" | relative_url }}" {% if page.url contains "/writing" %}aria-current="page"{% endif %}>Writing</a>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="frame">
+    <a href="{{ '/' | relative_url }}" class="wordmark">{{ site.title }}<small>, Ph.D.</small></a>
+    <nav aria-label="Primary">
+      <a href="{{ '/work/' | relative_url }}"{% if page.url contains '/work/' %} aria-current="{% if page.url == '/work/' %}page{% else %}location{% endif %}"{% endif %}>Work</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+      <a href="{{ '/writing/' | relative_url }}"{% if page.url contains '/writing/' %} aria-current="{% if page.url == '/writing/' %}page{% else %}location{% endif %}"{% endif %}>Writing</a>
+      <a href="{{ '/resume/' | relative_url }}"{% if page.url == '/resume/' %} aria-current="page"{% endif %}>Résumé</a>
     </nav>
   </div>
 </header>

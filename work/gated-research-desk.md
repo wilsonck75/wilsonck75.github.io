@@ -1,48 +1,24 @@
 ---
 layout: case-study
-title: A gated research desk
+title: What belongs in a shared research library?
 permalink: /work/gated-research-desk/
-kicker: Methods only
-summary: "A shared research library needs one scope stop, primary-source citation, a ban on invented figures, and a human merge gate."
-description: Methods note for a gated research desk, using a synthetic topic.
+kicker: Research tools
+summary: A draft can be useful to its author and still be risky for the next analyst who treats it as a source.
+description: Follow a fictional warranty disclosure from the research question to a reviewer’s publication decision.
 ---
 
-<p class="synthetic">Synthetic topic: “How should a fictional industrial distributor document warranty-reserve policy in a public 10-K?” No real papers, catalog entries, deal folders, or findings are published.</p>
+## Agree on the question
 
-## 1. The user, and the decision
+Consider a fictional industrial distributor. An analyst wants to know how the company describes its warranty reserve policy in its annual filing. That is a narrower question than whether the reserve is adequate.
 
-A research user needs a paper they can trust enough to read, not a pile of generated notes. The decision is whether a draft is in scope, sourced, and fit to merge into the shared library.
+I designed the research process to pause before drafting. A person confirms the question and which sources count. If the assignment is to document the policy, the filing is the starting point. Evaluating the reserve would require more evidence and a separate analysis.
 
-## 2. Constraints
+## Make claims easy to check
 
-- One scope stop, then execution. The work should not wander into a second question halfway through.
-- Claims cite primary sources.
-- Agents must not invent vendor companies, funding figures, or identifiers.
-- Delivery is a paper. A human is the merge and quality gate.
-- Membership is the access control.
+A draft should point the reader to the disclosure supporting each claim. If a model introduces a plausible industry survey with no traceable source, the reviewer needs to catch that before another analyst quotes it.
 
-## 3. What I designed and built
+I use primary sources, check the draft for unsupported figures and identifiers, and ask a reviewer to follow the citations back to the original material. If the filing leaves a question unanswered, the draft should say what is still unknown.
 
-The method is a gated desk, not a deployable app:
+## Decide what can be shared
 
-1. State the question and stop for scope.
-2. Execute against primary sources.
-3. Run prose checks.
-4. Refuse invented companies, figures, or identifiers.
-5. Hold a human merge gate before the paper enters the library.
-
-On the synthetic topic, a draft that cites a made-up warranty-reserve survey fails the gate even if the prose is clean.
-
-## 4. Failure points, and how success was evaluated
-
-Failures: skipping the scope stop, citing a summary instead of the filing, inventing a figure to fill a gap, and merging because the draft “looks finished.”
-
-Success is a paper whose claims can be walked back to a primary source, and a merge decision a person actually made.
-
-## 5. What a human still had to approve
-
-A person confirms scope and merges the paper. The model drafts. It does not publish into the library.
-
-## 6. What can be shown publicly
-
-The gate, the citation rule, and the synthetic topic. Real papers, topics, deal folders, and findings stay private.
+Access to the library follows membership. A person decides whether the paper answers the agreed question and whether the evidence is strong enough to add it to the collection. I use the same principle when [reviewing a quarterly brief]({{ '/writing/human-review-in-investment-workflow/' | relative_url }}).

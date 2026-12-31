@@ -1,19 +1,16 @@
 ---
 layout: note
-title: What “human review” has to mean in an investment workflow
+title: What can the reviewer stop?
 permalink: /writing/human-review-in-investment-workflow/
-description: Human review is a designed stop on specific decisions, not a hope that someone will glance at the output.
+description: Two questions I ask before treating human review as a real control in an investment process.
 ---
 
-“Human in the loop” is too vague for investment work. The useful version names the decisions a person still owns.
+When someone tells me a person reviews every AI-generated brief, I ask two questions. What can the reviewer see? What can they stop?
 
-In a reviewable workflow, a person still decides:
+Consider a board deck that reports higher revenue than the financial statement. A reviewer looking at one number in a polished paragraph has to rediscover the conflict. A reviewer looking at both figures, labels, dates and source pages can go straight to the deal team.
 
-- whether the required file exists
-- whether an empty extraction is acceptable
-- whether a disputed number is released
-- whether a brief is distributed
+The second question is about authority. If nobody resolves the discrepancy by the scheduled delivery time, does the brief still go out? In the process I designed, it waits for a person to approve it.
 
-If those decisions are left to the model, review is a courtesy. If they are designed stops, review is a control.
+That is the test I’d run in a demonstration. Give the workflow two conflicting documents, leave the exception unresolved and see what reaches the recipient.
 
-A synthetic example: a board slide and an official statement disagree on quarterly revenue. The model can flag the disagreement. It cannot choose the distributable figure.
+[Inspect a fictional revenue discrepancy]({{ '/#case' | relative_url }})
