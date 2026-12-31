@@ -462,4 +462,4 @@ I hope you enjoyed this deep dive into optimized prime number finding and analys
 
 ---
 
-_This post is part of the D³ Data Lab series exploring optimized data science applications in mathematics and beyond. Follow for more high-performance, data-driven insights!_
+_This is earlier technical work. See [Earlier work](/earlier/) for the current listing._

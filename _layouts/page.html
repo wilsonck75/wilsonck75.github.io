@@ -1,17 +1,12 @@
 ---
 layout: default
 ---
-<div class="container">
-    <div class="row">
-        <article class="col col-12 col-t-10 push-t-1 page">
-            <div class="page-content">
-                <div class="page-head">
-                    <h1 class="page-title">{{ page.title | escape }}</h1>
-                </div>
-                <div class="page-body">
-                    {{ content }}
-                </div>
-            </div>
-        </article> <!-- /.page -->
-    </div>
-</div>
+<main class="page-main{% if page.wide %} wide{% endif %}">
+  <div class="wrap">
+    {% if page.title %}
+    <p class="kicker">{{ page.kicker | default: site.title }}</p>
+    <h1>{{ page.title | escape }}</h1>
+    {% endif %}
+    {{ content }}
+  </div>
+</main>

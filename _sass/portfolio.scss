@@ -1,0 +1,392 @@
+// Quiet, institutional portfolio styles.
+
+$paper: #f6f3ec;
+$paper-2: #efeae0;
+$ink: #1b2430;
+$muted: #5b6470;
+$rule: #d5cfc3;
+$accent: #1e4668;
+$accent-2: #8a3b2a;
+$white: #fffdf8;
+$card: #fffdf8;
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: $ink;
+  background: $paper;
+  font-family: "Source Sans 3", "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: $accent;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  color: $accent-2;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+h1 { font-size: 2.15rem; margin: 0 0 0.6rem; }
+h2 { font-size: 1.45rem; margin: 2rem 0 0.7rem; }
+h3 { font-size: 1.15rem; margin: 1.5rem 0 0.5rem; }
+
+p, ul, ol, table, blockquote, pre {
+  margin: 0 0 1rem;
+}
+
+ul, ol {
+  padding-left: 1.2rem;
+}
+
+blockquote {
+  margin: 1.25rem 0;
+  padding: 0.2rem 0 0.2rem 1rem;
+  border-left: 3px solid $accent;
+  color: $muted;
+}
+
+code, pre {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+}
+
+pre {
+  overflow: auto;
+  padding: 0.9rem 1rem;
+  background: $paper-2;
+  border: 1px solid $rule;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+th, td {
+  border-bottom: 1px solid $rule;
+  padding: 0.55rem 0.45rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  font-weight: 600;
+  color: $muted;
+}
+
+.wrap {
+  width: min(1080px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.site-header {
+  border-bottom: 1px solid $rule;
+  background: rgba($white, 0.92);
+}
+
+.site-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 4.25rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: $ink;
+  text-decoration: none;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.15rem;
+}
+
+.brand img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+}
+
+.nav a {
+  color: $ink;
+  text-decoration: none;
+  font-size: 0.98rem;
+}
+
+.nav a:hover,
+.nav a[aria-current="page"] {
+  color: $accent;
+}
+
+.hero {
+  padding: 2.6rem 0 1.4rem;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 132px 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.hero img.portrait {
+  width: 132px;
+  height: 132px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid $rule;
+}
+
+.kicker {
+  margin: 0 0 0.4rem;
+  color: $muted;
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.lede {
+  font-size: 1.18rem;
+  max-width: 46rem;
+}
+
+.sublede {
+  color: $muted;
+  max-width: 46rem;
+}
+
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 1rem;
+  margin-top: 1rem;
+  color: $muted;
+  font-size: 0.98rem;
+}
+
+.meta-row a {
+  color: $accent;
+}
+
+.section {
+  padding: 1.4rem 0 0.4rem;
+}
+
+.section-title {
+  margin-top: 0;
+  padding-top: 0.4rem;
+  border-top: 1px solid $rule;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.card-grid.two {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.card {
+  display: block;
+  padding: 1.05rem 1.1rem 1.15rem;
+  background: $card;
+  border: 1px solid $rule;
+  color: inherit;
+  text-decoration: none;
+}
+
+.card:hover {
+  border-color: $accent;
+  color: inherit;
+}
+
+.card h3 {
+  margin: 0.2rem 0 0.45rem;
+  font-size: 1.12rem;
+}
+
+.card p {
+  margin: 0;
+  color: $muted;
+  font-size: 0.98rem;
+}
+
+.badge {
+  display: inline-block;
+  margin-bottom: 0.35rem;
+  color: $accent-2;
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.how-list {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.how-list li {
+  padding: 0.85rem 0.8rem;
+  background: $card;
+  border-top: 3px solid $accent;
+  font-size: 0.95rem;
+}
+
+.current-work {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.page-main,
+.case-main,
+.note-main {
+  padding: 2rem 0 3rem;
+}
+
+.page-main .wrap,
+.case-main .wrap,
+.note-main .wrap {
+  width: min(760px, calc(100% - 2rem));
+}
+
+.page-main.wide .wrap,
+.home-main .wrap {
+  width: min(1080px, calc(100% - 2rem));
+}
+
+.study-kicker {
+  color: $muted;
+  font-size: 0.92rem;
+}
+
+.skeleton h2 {
+  font-size: 1.2rem;
+}
+
+.note-box,
+.callout {
+  padding: 0.9rem 1rem;
+  background: $paper-2;
+  border: 1px solid $rule;
+}
+
+.synthetic {
+  font-size: 0.92rem;
+  color: $muted;
+}
+
+.site-footer {
+  margin-top: 2rem;
+  border-top: 1px solid $rule;
+  padding: 1.4rem 0 2rem;
+  color: $muted;
+  font-size: 0.95rem;
+}
+
+.site-footer a {
+  color: $muted;
+}
+
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+}
+
+.list-plain {
+  list-style: none;
+  padding: 0;
+}
+
+.list-plain li {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid $rule;
+}
+
+.list-plain a.title {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.15rem;
+  text-decoration: none;
+  color: $ink;
+}
+
+.muted { color: $muted; }
+
+.resume-role {
+  margin-top: 1.4rem;
+}
+
+.resume-role h3 {
+  margin-bottom: 0.15rem;
+}
+
+.role-meta {
+  color: $muted;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 860px) {
+  .card-grid,
+  .card-grid.two,
+  .how-list,
+  .current-work,
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero img.portrait {
+    width: 96px;
+    height: 96px;
+  }
+
+  .site-header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.85rem 0;
+  }
+}

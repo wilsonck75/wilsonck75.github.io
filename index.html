@@ -1,15 +1,78 @@
 ---
 layout: default
+title: Home
 ---
-<div class="container">
-    <div class="row">
-        <div class="col col-12 col-t-12">
-            <div class="row">
-                {% for post in paginator.posts %}
-                    {% include post-card.html %}
-                {% endfor %}
-            </div>
-            {% include pagination.html %}
+<main class="home-main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <img class="portrait" src="{{ site.avatar_image | relative_url }}" alt="Charlie Wilson">
+      <div>
+        <p class="kicker">{{ site.location }}</p>
+        <h1>Charlie Wilson</h1>
+        <p class="lede">I build and evaluate AI systems for real financial work. Former global portfolio manager. I can sit with the people who will use the system and still write the Python that makes it real.</p>
+        <p class="sublede">I start by learning how the work is actually done, then turn that into a workflow with clear steps, failure points, and a way to measure success.</p>
+        <div class="meta-row">
+          <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+          <a href="{{ site.linkedin }}">LinkedIn</a>
+          <a href="{{ site.github }}">GitHub</a>
+          <a href="{{ "/resume/" | relative_url }}">Resume</a>
         </div>
+      </div>
     </div>
-</div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2 class="section-title">Featured work</h2>
+      <div class="card-grid">
+        <a class="card" href="{{ "/work/investment-operations/" | relative_url }}">
+          <span class="badge">Paladin · sanitized</span>
+          <h3>Building a reviewable AI workflow for investment operations</h3>
+          <p>Source-of-record rules, cited extraction, validation, and a human gate before anything is treated as distributable.</p>
+        </a>
+        <a class="card" href="{{ "/work/harness/" | relative_url }}">
+          <span class="badge">Work in progress</span>
+          <h3>harness: a Claude agent loop with permissions, budgets, and tests</h3>
+          <p>A small Messages API loop. The public repository is being prepared for release.</p>
+        </a>
+        <a class="card" href="{{ "/work/finance-evaluation/" | relative_url }}">
+          <span class="badge">Evaluation</span>
+          <h3>Finance workflows and model review</h3>
+          <p>How finance-specific tasks, rubrics, and reference checks change a go or no-go decision.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2 class="section-title">How I work</h2>
+      <ol class="how-list">
+        <li>Decide which system is allowed to assert a fact.</li>
+        <li>Keep retrieval deterministic.</li>
+        <li>Let the model extract or summarize.</li>
+        <li>Measure against a gold set or a source re-read.</li>
+        <li>Keep a human on release.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2 class="section-title">Current work</h2>
+      <div class="current-work">
+        <div class="card">
+          <span class="badge">Paladin Capital Group</span>
+          <h3>Director of AI and Data Analytics</h3>
+          <p>Designing, building, and evaluating enterprise AI workflows with investment and operations teams. Public write-ups use synthetic examples only.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Uber AI Solutions</span>
+          <h3>AI evaluation for financial services</h3>
+          <p>Applied evaluation of multistep finance workflows, and earlier lead review of finance-specific model evaluations. Client identity is omitted.</p>
+        </div>
+      </div>
+      <p style="margin-top:1.2rem"><a href="{{ "/work/" | relative_url }}">See all case studies</a></p>
+    </div>
+  </section>
+</main>
